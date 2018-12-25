@@ -7,3 +7,5 @@ To achieve that this library enables you to store your domain objects with two t
 Lets make this concrete:
 
 ... table format examples ...
+
+The record history tells us how our knowledge of that object changed over time. Record time is when we were informed about when something happened. Actual time is the time when something happened. I think of the first dimension as actual time: the time something happened in the real world. The second dimension is record time, the time we knew about it.
